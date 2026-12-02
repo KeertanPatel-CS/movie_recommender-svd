@@ -1,7 +1,7 @@
 import numpy as np
 
 
-def bias_baseline(R):
+def baseline(R):
     """Overall mean plus one user effect and one movie effect."""
     known = ~np.isnan(R)
     mu = np.nanmean(R)
@@ -18,11 +18,6 @@ def bias_baseline(R):
     )
 
     return mu, b_user, b_item
-
-def baseline(R):
-    """Use the Milestone 2 baseline with the Milestone 3 function name."""
-    return bias_baseline(R)
-
 
 def baseline_matrix(R):
     """Create baseline predictions for every user and movie."""
