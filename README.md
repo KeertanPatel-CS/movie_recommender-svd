@@ -115,10 +115,8 @@ listed in `requirements.txt`.
 
 ## Use of AI tools
 
-We used ChatGPT/Codex to help draft and revise Python code,
-debug notebook errors, organize shared functions, interpret outputs,
-and draft explanations and this README. It also suggested wording
-for the personal recommendation reflection based on Kirtan's ratings.
+We used ChatGPT/Codex to understand better the contents of the instructions in the individual milestones. 
+In some cases, it helped us understand what we exactly need to code and showed us how some code functions work
 
 We ran the notebooks and checked the reported numerical results
 against their outputs. Kirtan supplied the personal movie ratings.
